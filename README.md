@@ -4,13 +4,7 @@
   nivel: "Pleno"
   experiencia: "+3 anos",
   stacks: "Full Stack",
-  linguagens: [
-    "JavaScript",
-    "TypeScript",
-    "PHP",
-    "Java",
-    "Go"
-  ]
+  linguagens: ["JavaScript", "TypeScript", "PHP", "Java", "Go"]
 }
 ```
 ---

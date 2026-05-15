@@ -26,5 +26,4 @@
 
 | Projeto | Descrição | Tecnologias |
 |--------|-----------|-------------|
-| [Astra Finance](https://github.com/SEU_USERNAME/projeto-a) | Descrição breve do projeto A | NextJS |
-| [Projeto B](https://github.com/SEU_USERNAME/projeto-b) | Descrição breve do projeto B | React + PHP |
+| [Astra Finance](https://github.com/SEU_USERNAME/projeto-a) | Aplicativo de Finanças Pessoal | NextJS |

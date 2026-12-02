@@ -4,7 +4,7 @@
   nivel: "Pleno"
   experiencia: "+3 anos",
   stacks: "Full Stack",
-  linguagens: ["JavaScript", "TypeScript", "PHP", "Java", "Go"]
+  linguagens: ["JavaScript", "TypeScript", "PHP", "Java"]
 }
 ```
 ---
@@ -16,7 +16,6 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
@@ -31,4 +30,4 @@
 
 | Projeto | Descrição | Tecnologias |
 |--------|-----------|-------------|
-| [Astra Finance](https://github.com/SEU_USERNAME/projeto-a) | Aplicativo de Finanças Pessoal | NextJS |
+| [Pingou](https://pingoubr.com) | Aplicativo de Grupos de Ofertas | NextJS |
